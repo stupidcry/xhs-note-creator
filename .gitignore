@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Node modules / dependencies
+node_modules/
+package-lock.json
+yarn.lock
+
+# Output / generated files
+output/
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.pdf
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*~
+
+# IDE / Editor
+.vscode/
+.idea/
+*.sublime-*
+
+# Fonts (large binary files)
+assets/fonts/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
